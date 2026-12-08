@@ -21,8 +21,8 @@ export interface BooksText {
 
 export const books: Record<Lang, BooksText> = {
   en: {
-    navTitle: 'Books', title: 'Brainy Bee: Brain Booster Activity Book', subtitle: 'A 33-page printed activity book for ages 4–7',
-    badge: 'Level 1 · Ages 4–7',
+    navTitle: 'Books', title: 'Brainy Bee: Brain Booster Activity Book', subtitle: 'A 33-page printed activity book for ages 3–5',
+    badge: 'Level 1 · Ages 3–5',
     lead: 'Mazes, odd-one-out puzzles, counting, patterns, dot-to-dot and colour-by-number. Every page trains one thinking skill, with a short tip for the grown-up beside it. Bangla with English hints.',
     perks: ['33 pages, one skill per page', 'Focus · Logic · Memory · Creativity · Fine motor', 'A tip for parents on every page', 'Pay cash when the book arrives'],
     previewTitle: 'Take a look inside', previewNote: 'Cover and three sample pages. Tap a picture to enlarge.', coverAlt: 'Front cover of Brainy Bee',
@@ -36,8 +36,8 @@ export const books: Record<Lang, BooksText> = {
     consent: 'We use your details only to deliver this order.', close: 'Close',
   },
   bn: {
-    navTitle: 'বই', title: 'মৌ-এর মগজ খেলা (Brainy Bee)', subtitle: '৪–৭ বছরের জন্য ৩৩ পৃষ্ঠার ছাপানো অ্যাক্টিভিটি বই',
-    badge: 'লেভেল ১ · বয়স ৪–৭',
+    navTitle: 'বই', title: 'মৌ-এর মগজ খেলা (Brainy Bee)', subtitle: '৩–৫ বছরের জন্য ৩৩ পৃষ্ঠার ছাপানো অ্যাক্টিভিটি বই',
+    badge: 'লেভেল ১ · বয়স ৩–৫',
     lead: 'গোলকধাঁধা, কোনটা আলাদা, গোনা, নকশা মেলানো, বিন্দু মেলানো আর সংখ্যা দেখে রং করা। প্রতিটি পৃষ্ঠা একটি করে ভাবনার দক্ষতা গড়ে, পাশে অভিভাবকের জন্য ছোট টিপস। বাংলায়, ইংরেজি ইঙ্গিতসহ।',
     perks: ['৩৩ পৃষ্ঠা, প্রতি পৃষ্ঠায় একটি দক্ষতা', 'মনোযোগ · যুক্তি · স্মৃতি · সৃজনশীলতা · হাতের দক্ষতা', 'প্রতি পৃষ্ঠায় অভিভাবকের টিপস', 'বই হাতে পেয়ে টাকা দিন'],
     previewTitle: 'ভেতরটা একটু দেখুন', previewNote: 'প্রচ্ছদ আর তিনটি নমুনা পৃষ্ঠা। ছবিতে ট্যাপ করলে বড় হবে।', coverAlt: 'মৌ-এর মগজ খেলা বইয়ের প্রচ্ছদ',

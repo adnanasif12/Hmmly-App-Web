@@ -74,6 +74,19 @@ service cloud.firestore {
       allow read, update, delete: if isAdmin();
     }
 
+    // Pre-launch waitlist: anyone may add one (validated), only the admin can read or change them.
+    match /waitlist/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['name', 'phone', 'src', 'lang', 'status', 'createdAt'])
+        && str(request.resource.data.name, 80)
+        && str(request.resource.data.phone, 20)
+        && request.resource.data.phone.matches('^\\+8801[0-9]{9}$')
+        && str(request.resource.data.src, 40)
+        && request.resource.data.lang in ['en', 'bn']
+        && request.resource.data.status == 'new'
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if isAdmin();
+    }
+
     // Gift fulfilment status: admin only (parents can never mark their own gift "shipped").
     match /fulfillment/{uid} {
       allow read, write: if isAdmin();

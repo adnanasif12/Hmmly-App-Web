@@ -5,7 +5,7 @@ import { Logo } from './Logo';
 import { LangSwitch } from './LangSwitch';
 import { ui } from '@/content/pages';
 
-type Page = 'privacy' | 'contact' | 'delete' | 'books';
+type Page = 'privacy' | 'contact' | 'delete' | 'books' | 'waitlist';
 const FOOT: Record<Lang, { books: string; privacy: string; contact: string; del: string; tagline: string }> = {
   en: { books: 'Books', privacy: 'Privacy', contact: 'Contact', del: 'Delete my data', tagline: 'Little heads, big ideas' },
   bn: { books: 'বই', privacy: 'গোপনীয়তা', contact: 'যোগাযোগ', del: 'তথ্য মুছুন', tagline: 'ছোট্ট মাথা, বড় ভাবনা' },
