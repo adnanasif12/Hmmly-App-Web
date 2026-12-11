@@ -8,14 +8,14 @@ import { btnStyle, fieldStyle, labelStyle, msgStyle } from './PageShell';
 
 const T = {
   en: {
-    name: 'Your name', phone: 'Mobile number (01XXXXXXXXX)', consent: 'I agree that Hmmly may SMS me once when the app is ready. I can ask to be removed at any time.',
-    join: 'Put me on the list', sending: 'Saving…', ok: 'You are on the list! We will message you the moment Hmmly is ready.',
+    name: 'Your name', phone: 'Mobile number (01XXXXXXXXX)', consent: 'I agree that Thinkflies may SMS me once when the app is ready. I can ask to be removed at any time.',
+    join: 'Put me on the list', sending: 'Saving…', ok: 'You are on the list! We will message you the moment Thinkflies is ready.',
     required: 'Please fill in your name and number.', phoneBad: 'Please enter a Bangladeshi mobile number, like 01712345678.', consentBad: 'Please tick the box so we may message you.',
     failed: 'Sorry, we could not save that. Please try again in a moment.', wait: 'Please wait a minute before trying again.',
   },
   bn: {
-    name: 'আপনার নাম', phone: 'মোবাইল নম্বর (01XXXXXXXXX)', consent: 'অ্যাপ তৈরি হলে Hmmly আমাকে একবার এসএমএস পাঠাতে পারে, এতে আমি রাজি। চাইলে যেকোনো সময় তালিকা থেকে নাম সরাতে পারব।',
-    join: 'তালিকায় নাম লেখান', sending: 'সংরক্ষণ হচ্ছে…', ok: 'আপনার নাম তালিকায় উঠেছে! Hmmly চালু হলেই আপনাকে জানাব।',
+    name: 'আপনার নাম', phone: 'মোবাইল নম্বর (01XXXXXXXXX)', consent: 'অ্যাপ তৈরি হলে Thinkflies আমাকে একবার এসএমএস পাঠাতে পারে, এতে আমি রাজি। চাইলে যেকোনো সময় তালিকা থেকে নাম সরাতে পারব।',
+    join: 'তালিকায় নাম লেখান', sending: 'সংরক্ষণ হচ্ছে…', ok: 'আপনার নাম তালিকায় উঠেছে! Thinkflies চালু হলেই আপনাকে জানাব।',
     required: 'নাম ও নম্বর দিন।', phoneBad: 'বাংলাদেশের মোবাইল নম্বর দিন, যেমন 01712345678।', consentBad: 'বার্তা পাঠাতে পারার জন্য বক্সে টিক দিন।',
     failed: 'দুঃখিত, সংরক্ষণ করা যায়নি। একটু পরে আবার চেষ্টা করুন।', wait: 'আবার চেষ্টার আগে এক মিনিট অপেক্ষা করুন।',
   },

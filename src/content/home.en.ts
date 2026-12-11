@@ -11,7 +11,7 @@ export const homeEN: HomeContent = {
     "navBlog": "Blog",
     "navBooks": "Books",
     "blogKicker": "Blog · 8 min read",
-    "blogTitle": "Why Hmmly? Who it is for, and what children gain",
+    "blogTitle": "Why Thinkflies? Who it is for, and what children gain",
     "blogSub": "The benefits for children and parents, what a session looks like, the research behind it, and how it handles screen time.",
     "blogCta": "Read the article",
     "eyebrow": "For ages 3–5 · Bangla & English",
@@ -22,11 +22,11 @@ export const homeEN: HomeContent = {
     "ctaHow": "See how it works",
     "qrTitle": "Scan to download",
     "qrSub": "Point your phone camera at the code — it opens the Play Store.",
-    "qrAlt": "QR code to download Hmmly from the Play Store",
+    "qrAlt": "QR code to download Thinkflies from the Play Store",
     "qrHand": "Point, scan, play!",
     "trust": "Free · No ads · Play without internet",
     "pingNote": "Ping! a new idea",
-    "altHome": "Hmmly home screen: Jonu and the story path",
+    "altHome": "Thinkflies home screen: Jonu and the story path",
     "altPath": "The story path: five stories one after another",
     "altProgress": "The grown-ups’ page: stories, ideas and thinking-skill progress",
     "factsLabel": "At a glance",
@@ -46,7 +46,7 @@ export const homeEN: HomeContent = {
     "daduBody": "For grown-ups. He gives one small tip at the right moment — what to ask, when to pause.",
     "parentsKicker": "For parents",
     "parentsTitle": "You don’t need to know the answer.",
-    "parentsSub": "Hmmly coaches you in the moment: what to ask, when to wait, how to praise. Afterwards, one tap — and the grown-ups’ page shows progress across 10 thinking skills.",
+    "parentsSub": "Thinkflies coaches you in the moment: what to ask, when to wait, how to praise. Afterwards, one tap — and the grown-ups’ page shows progress across 10 thinking skills.",
     "anyoneTitle": "Anyone at home can play.",
     "anyoneBody": "Ammu, Abbu, grandparents, an aunt, an older sibling — the app tells whoever plays what to set up and how to help, in one minute.",
     "skillsTitle": "10 thinking skills, little by little",
@@ -63,7 +63,7 @@ export const homeEN: HomeContent = {
     "fFaq": "FAQ",
     "fContact": "Contact",
     "fDelete": "Delete my data",
-    "copyright": "© 2026 Hmmly. All rights reserved."
+    "copyright": "© 2026 Thinkflies. All rights reserved."
   },
   "img": {
     "home": "/images/home-0a57b30d.webp",
@@ -252,7 +252,7 @@ export const homeEN: HomeContent = {
   "faqs": [
     {
       "side": "hm-inl",
-      "q": "What age is Hmmly for?",
+      "q": "What age is Thinkflies for?",
       "a": "Ages 3 to 5 for now. Levels for older children will follow."
     },
     {

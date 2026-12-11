@@ -34,13 +34,13 @@ export function AdminApp() {
   }, []);
   useEffect(() => { if (ok) void Promise.resolve().then(refresh); }, [ok, refresh]);
 
-  const wrap = { maxWidth: 1000, margin: '0 auto', padding: '32px 20px 80px', fontFamily: "'Inter',system-ui,sans-serif", color: '#111' } as const;
-  if (!firebaseReady) return <main style={wrap}><h1 style={h1Style}>Hmmly admin</h1><p style={msgStyle(false)}>Firebase web config is missing (NEXT_PUBLIC_FIREBASE_API_KEY / APP_ID).</p></main>;
+  const wrap = { maxWidth: 1000, margin: '0 auto', padding: '32px 20px 80px', fontFamily: "var(--hm-body)", color: '#111' } as const;
+  if (!firebaseReady) return <main style={wrap}><h1 style={h1Style}>Thinkflies admin</h1><p style={msgStyle(false)}>Firebase web config is missing (NEXT_PUBLIC_FIREBASE_API_KEY / APP_ID).</p></main>;
   if (user === undefined) return <main style={wrap}><p>Loading…</p></main>;
   if (!user) return (
     <main style={wrap}>
-      <h1 style={h1Style}>Hmmly admin</h1>
-      <p>Sign in with the Google account that owns Hmmly.</p>
+      <h1 style={h1Style}>Thinkflies admin</h1>
+      <p>Sign in with the Google account that owns Thinkflies.</p>
       <button type="button" style={btnStyle} onClick={() => googleSignIn().catch((e: Error) => setErr(e.message))}>Sign in with Google</button>
       {err && <p style={msgStyle(false)}>{err}</p>}
     </main>
@@ -48,7 +48,7 @@ export function AdminApp() {
   if (!ok) return (
     <main style={wrap}>
       <h1 style={h1Style}>No access</h1>
-      <p>{user.email} is not an admin of Hmmly.</p>
+      <p>{user.email} is not an admin of Thinkflies.</p>
       <button type="button" style={btnStyle} onClick={() => adminSignOut()}>Sign out</button>
     </main>
   );
@@ -57,16 +57,16 @@ export function AdminApp() {
   const newDels = dels.filter((m) => m.status === 'new').length;
   const newOrders = orders.filter((o) => o.status === 'new').length;
   const tabBtn = (t: Tab, label: string) => (
-    <button key={t} type="button" onClick={() => setTab(t)} aria-pressed={tab === t} style={{ ...btnStyle, minHeight: 44, boxShadow: 'none', background: tab === t ? '#111' : '#fff', color: tab === t ? '#FFB82E' : '#111' }}>{label}</button>
+    <button key={t} type="button" onClick={() => setTab(t)} aria-pressed={tab === t} style={{ ...btnStyle, minHeight: 44, background: tab === t ? '#111' : '#fff', color: tab === t ? '#FFB82E' : '#111' }}>{label}</button>
   );
 
   return (
     <main style={wrap}>
       <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap', marginBottom: 20 }}>
-        <h1 style={{ ...h1Style, margin: 0 }}>Hmmly admin</h1>
+        <h1 style={{ ...h1Style, margin: 0 }}>Thinkflies admin</h1>
         <span style={{ marginLeft: 'auto', fontSize: 14 }}>{user.email}</span>
-        <button type="button" style={{ ...btnStyle, minHeight: 40, boxShadow: 'none', background: '#fff' }} onClick={refresh} disabled={busy}>{busy ? 'Loading…' : 'Refresh'}</button>
-        <button type="button" style={{ ...btnStyle, minHeight: 40, boxShadow: 'none', background: '#fff' }} onClick={() => adminSignOut()}>Sign out</button>
+        <button type="button" style={{ ...btnStyle, minHeight: 40, background: '#fff' }} onClick={refresh} disabled={busy}>{busy ? 'Loading…' : 'Refresh'}</button>
+        <button type="button" style={{ ...btnStyle, minHeight: 40, background: '#fff' }} onClick={() => adminSignOut()}>Sign out</button>
       </div>
       <div role="group" aria-label="Sections" style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 20 }}>
         {tabBtn('orders', `Book orders (${newOrders} new)`)}{tabBtn('gifts', `Gifts (${gifts.length})`)}{tabBtn('messages', `Messages (${newMsgs} new)`)}{tabBtn('deletions', `Deletion requests (${newDels} new)`)}
@@ -126,8 +126,8 @@ function MsgList({ col, rows, onChange }: { col: 'supportMessages' | 'deletionRe
           </div>
           <p style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', margin: '10px 0' }}>{m.message}</p>
           <div style={{ display: 'flex', gap: 8 }}>
-            <button type="button" style={{ ...btnStyle, minHeight: 40, boxShadow: 'none' }} onClick={async () => { await setMsgStatus(col, m.id, m.status === 'done' ? 'new' : 'done'); onChange(); }}>{m.status === 'done' ? 'Reopen' : 'Mark done'}</button>
-            {m.status === 'done' && <button type="button" style={{ ...btnStyle, minHeight: 40, boxShadow: 'none', background: '#fff' }} onClick={async () => { await removeMsg(col, m.id); onChange(); }}>Delete</button>}
+            <button type="button" style={{ ...btnStyle, minHeight: 40, }} onClick={async () => { await setMsgStatus(col, m.id, m.status === 'done' ? 'new' : 'done'); onChange(); }}>{m.status === 'done' ? 'Reopen' : 'Mark done'}</button>
+            {m.status === 'done' && <button type="button" style={{ ...btnStyle, minHeight: 40, background: '#fff' }} onClick={async () => { await removeMsg(col, m.id); onChange(); }}>Delete</button>}
           </div>
         </section>
       ))}
@@ -146,7 +146,7 @@ function OrderList({ rows, onChange }: { rows: OrderRow[]; onChange: () => void 
             <span>{o.qty} × book · ৳{o.total} (COD)</span>
             <span style={{ marginLeft: 'auto', fontSize: 13, color: '#62625C' }}>{o.lang.toUpperCase()} · {when(o.when)}</span>
           </div>
-          <div><b>{o.name}</b> · <a href={`tel:${o.phone}`}>{o.phone}</a></div>
+          <div><b>{o.name}</b> · <a href={`https://wa.me/${o.phone.replace(/\D/g, '')}`} target="_blank" rel="noopener noreferrer">WhatsApp {o.phone}</a></div>
           <div style={{ overflowWrap: 'anywhere' }}>{o.district}: {o.address}</div>
           {o.note && <div style={{ overflowWrap: 'anywhere', color: '#3A3A36' }}>Note: {o.note}</div>}
           <select aria-label="Order status" value={o.status} style={{ ...fieldStyle, width: 'auto', minHeight: 44, marginTop: 6, justifySelf: 'start' }}

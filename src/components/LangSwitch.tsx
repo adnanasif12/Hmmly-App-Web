@@ -19,7 +19,7 @@ export function LangSwitch({ lang, page }: { lang: Lang; page: 'home' | 'blog' |
             aria-current={on ? 'true' : undefined}
             style={{
               display: 'inline-flex', alignItems: 'center', minHeight: 40, padding: '0 14px', border: 0, borderRadius: 999,
-              fontFamily: "'Hind Siliguri','Inter',sans-serif", fontWeight: 700, fontSize: 15, cursor: 'pointer',
+              fontFamily: "var(--hm-body)", fontWeight: 700, fontSize: 15, cursor: 'pointer',
               textDecoration: 'none', background: on ? '#111111' : '#FFFFFF', color: on ? '#FFB82E' : '#111111',
             }}
           >

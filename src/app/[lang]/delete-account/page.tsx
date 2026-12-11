@@ -22,7 +22,7 @@ export default async function Page({ params }: P) {
       <p style={{ fontSize: 18, lineHeight: 1.6 }}>{u.delLead}</p>
       <ul style={{ lineHeight: 1.7, paddingLeft: 22, margin: '0 0 24px' }}>{u.delWhat.map((w) => <li key={w}>{w}</li>)}</ul>
       <DeleteAccount lang={lang} />
-      <h2 style={{ fontFamily: "'Space Grotesk','Hind Siliguri',sans-serif", fontSize: 24, margin: '40px 0 8px' }}>{u.delOrForm}</h2>
+      <h2 style={{ fontFamily: "var(--hm-head)", fontSize: 24, margin: '40px 0 8px' }}>{u.delOrForm}</h2>
       <p style={{ margin: '0 0 16px' }}>{u.delFormTitle}</p>
       <div style={cardStyle}><ContactForm lang={lang} kind="deletion" /></div>
     </PageShell>

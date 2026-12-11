@@ -21,7 +21,7 @@ export default async function Page({ params }: P) {
       <p style={{ fontSize: 18, lineHeight: 1.6 }}>{p.intro}</p>
       {p.sections.map((s) => (
         <section key={s.h}>
-          <h2 style={{ fontFamily: "'Space Grotesk','Hind Siliguri',sans-serif", fontSize: 24, margin: '32px 0 8px' }}>{s.h}</h2>
+          <h2 style={{ fontFamily: "var(--hm-head)", fontSize: 24, margin: '32px 0 8px' }}>{s.h}</h2>
           {s.p?.map((t) => <p key={t} style={{ lineHeight: 1.7, margin: '0 0 12px' }}>{t}</p>)}
           {s.ul && <ul style={{ lineHeight: 1.7, paddingLeft: 22 }}>{s.ul.map((t) => <li key={t} style={{ marginBottom: 8 }}>{t}</li>)}</ul>}
         </section>

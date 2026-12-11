@@ -4,20 +4,20 @@ export const blogEN: BlogContent = {
   "t": {
     "back": "Home",
     "download": "Download",
-    "kicker": "Hmmly blog",
-    "title": "Why Hmmly? Who it is for, and what children gain",
+    "kicker": "Thinkflies blog",
+    "title": "Why Thinkflies? Who it is for, and what children gain",
     "dek": "How small everyday problems grow big thinking — a plain guide for parents, grandparents and everyone who looks after a little one.",
-    "meta": "Hmmly team · 8 min read",
+    "meta": "Thinkflies team · 10 min read",
     "toc": "In this article",
     "altStory": "Story screen: Jonu playing with his red ball",
     "ctaTitle": "Ready to meet Jonu?",
     "ctaSub": "The first 5 stories are free, with no ads. Try the first one tonight.",
     "android": "Get it on Android",
     "backHome": "Back to home",
-    "qrAlt": "QR code to download Hmmly from the Play Store",
+    "qrAlt": "QR code to download Thinkflies from the Play Store",
     "qrHand": "Scan and play!",
     "tagline": "Little heads, big ideas",
-    "copyright": "© 2026 Hmmly"
+    "copyright": "© 2026 Thinkflies"
   },
   "img": {
     "story": "/images/story-96d19cd4.webp"
@@ -29,8 +29,8 @@ export const blogEN: BlogContent = {
       "h": "Small problems, big thinking",
       "paras": [
         "A ball rolls under the sofa. A sock has lost its pair. A shadow disappears from the wall. To a grown-up these are nothing. To a four-year-old, each one is a real puzzle — and a chance to practise the kind of thinking that school and life will ask for later.",
-        "Hmmly turns these everyday moments into short, playful sessions. Jonu the firefly has a problem, your child solves it with real things from home, and you are shown how to ask instead of tell. No worksheets, no drills, no scores.",
-        "This article explains who Hmmly is for, what children and parents get out of it, and why it is built the way it is."
+        "Thinkflies turns these everyday moments into short, playful sessions. Jonu the firefly has a problem, your child solves it with real things from home, and you are shown how to ask instead of tell. No worksheets, no drills, no scores.",
+        "This article explains who Thinkflies is for, what children and parents get out of it, and why it is built the way it is."
       ],
       "side": "hm-inl",
       "cards": [],
@@ -45,7 +45,7 @@ export const blogEN: BlogContent = {
       "h": "Why thinking skills, and why now?",
       "paras": [
         "The years from three to five are when children learn how to learn. They start to notice details, hold a goal in mind, try one thing and then another, and put their ideas into words. These habits grow with practice — the same way language does.",
-        "But everyday life rarely gives children the chance to practise. When something goes wrong, an adult usually fixes it in seconds, or a screen fills the gap. Hmmly gives a few protected minutes where the child is the one who has to think — with a calm adult beside them."
+        "But everyday life rarely gives children the chance to practise. When something goes wrong, an adult usually fixes it in seconds, or a screen fills the gap. Thinkflies gives a few protected minutes where the child is the one who has to think — with a calm adult beside them."
       ],
       "side": "hm-inr",
       "cards": [],
@@ -57,7 +57,7 @@ export const blogEN: BlogContent = {
     {
       "id": "blog-who",
       "n": "3",
-      "h": "Who is Hmmly for?",
+      "h": "Who is Thinkflies for?",
       "paras": [
         "In one line: children aged 3 to 5, and whichever grown-up sits beside them."
       ],
@@ -147,7 +147,7 @@ export const blogEN: BlogContent = {
       "n": "5",
       "h": "What parents gain",
       "paras": [
-        "Most of us want to help our children think, but in the moment it is hard to know what to say. Hmmly puts the right words on your screen at the right time."
+        "Most of us want to help our children think, but in the moment it is hard to know what to say. Thinkflies puts the right words on your screen at the right time."
       ],
       "side": "hm-inl",
       "cards": [],
@@ -182,11 +182,91 @@ export const blogEN: BlogContent = {
       "note": ""
     },
     {
-      "id": "blog-session",
+      "id": "blog-focus",
       "n": "6",
+      "h": "How to help your child focus (ages 3–5)",
+      "paras": [
+        "If your four-year-old drops a game after two minutes, nothing is wrong. Short attention is normal at this age. What helps is not “sit still and listen” but a small task they can do with their hands, one thing at a time.",
+        "Parents often search for ways to improve a child’s concentration, to make studying more interesting, or to get them away from the mobile. The ideas below work at home with things you already have, and they are the same ideas Thinkflies is built on."
+      ],
+      "side": "hm-inl",
+      "cards": [],
+      "list": [
+        {
+          "b": "One small problem at a time.",
+          "text": "A single question like “How can we get the ball out?” holds a child longer than a pile of toys."
+        },
+        {
+          "b": "Hands-on beats listening.",
+          "text": "Children this age stay with a task when they can touch, move and try things."
+        },
+        {
+          "b": "Keep it short.",
+          "text": "Ten minutes with full attention is a good session. Stop while they still want more."
+        },
+        {
+          "b": "Let them try first, then wait.",
+          "text": "Count to three before you speak. Often the next idea comes in that quiet gap."
+        },
+        {
+          "b": "Praise the trying.",
+          "text": "“You kept going when it was tricky!” helps more than “well done, clever girl.”"
+        },
+        {
+          "b": "Phone down.",
+          "text": "In Thinkflies the screen is for the story. Once the problem starts, the phone goes down and the play happens in the room."
+        }
+      ],
+      "steps": [],
+      "quote": "",
+      "note": "Every child is different. If you are worried about your child’s attention or development, talk to your child’s doctor or a specialist. Thinkflies is a play app, not a test or a treatment."
+    },
+    {
+      "id": "blog-together",
+      "n": "7",
+      "h": "Spending time with your child without a mobile",
+      "paras": [
+        "Many parents say the same thing: “I am home, but we are not really together.” A few minutes of full attention does more than a long evening in the same room with a screen.",
+        "You do not need to be a teacher or know the answer. You only need to be curious beside your child."
+      ],
+      "side": "hm-inr",
+      "cards": [],
+      "list": [
+        {
+          "b": "Ask, do not tell.",
+          "text": "“What have you tried so far?” shows your child that their ideas matter to you."
+        },
+        {
+          "b": "Listen to the whole answer.",
+          "text": "Nod, wait, and let them finish, even if the idea will not work. There is no wrong answer."
+        },
+        {
+          "b": "Pick one regular time.",
+          "text": "After Maghrib, after dinner, after the afternoon nap. A fixed moment is easier to keep than a vague “sometime today.”"
+        },
+        {
+          "b": "Everyone can join.",
+          "text": "Ammu, Abbu, Dadu, Nanu, an older brother or sister. The app offers the same simple questions to any grown-up."
+        },
+        {
+          "b": "Talk about it at bedtime.",
+          "text": "“Remember how you built a path with a pillow?” The idea notebook gives you something real to talk about."
+        },
+        {
+          "b": "No guilt.",
+          "text": "Once a week still counts. A missed day is just a missed day."
+        }
+      ],
+      "steps": [],
+      "quote": "“Ten minutes of real attention is worth more than an hour of half-attention.”",
+      "note": ""
+    },
+    {
+      "id": "blog-session",
+      "n": "8",
       "h": "One session, from start to finish",
       "paras": [
-        "An example evening: it is after Maghrib. Ammu opens Hmmly and Rafi sits down beside her."
+        "An example evening: it is after Maghrib. Ammu opens Thinkflies and Rafi sits down beside her."
       ],
       "side": "hm-inr",
       "cards": [],
@@ -223,10 +303,10 @@ export const blogEN: BlogContent = {
     },
     {
       "id": "blog-research",
-      "n": "7",
+      "n": "9",
       "h": "Why it works: the research behind it",
       "paras": [
-        "Each small rule in Hmmly comes from well-known research on how young children learn."
+        "Each small rule in Thinkflies comes from well-known research on how young children learn."
       ],
       "side": "hm-inl",
       "cards": [],
@@ -241,7 +321,7 @@ export const blogEN: BlogContent = {
         },
         {
           "b": "Just enough help.",
-          "text": "Giving the smallest hint that keeps a child moving, then stepping back, is called scaffolding (Wood, Bruner and Ross, 1976). Hmmly’s help ladder is built on it."
+          "text": "Giving the smallest hint that keeps a child moving, then stepping back, is called scaffolding (Wood, Bruner and Ross, 1976). Thinkflies’s help ladder is built on it."
         },
         {
           "b": "Retelling grows language.",
@@ -258,14 +338,14 @@ export const blogEN: BlogContent = {
       ],
       "steps": [],
       "quote": "",
-      "note": "Please note: Hmmly is a play and parenting app. It is not a test, a diagnosis or a screening tool."
+      "note": "Please note: Thinkflies is a play and parenting app. It is not a test, a diagnosis or a screening tool."
     },
     {
       "id": "blog-screen",
-      "n": "8",
+      "n": "10",
       "h": "A different kind of screen time",
       "paras": [
-        "Many apps for children are built to keep them watching. Hmmly is built to get them off the screen and playing."
+        "Many apps for children are built to keep them watching. Thinkflies is built to get them off the screen and playing."
       ],
       "side": "hm-inr",
       "cards": [],
@@ -293,10 +373,10 @@ export const blogEN: BlogContent = {
     },
     {
       "id": "blog-bd",
-      "n": "9",
+      "n": "11",
       "h": "Made for families in Bangladesh",
       "paras": [
-        "Hmmly is designed around how families here actually live."
+        "Thinkflies is designed around how families here actually live."
       ],
       "side": "hm-inl",
       "cards": [],
@@ -324,8 +404,8 @@ export const blogEN: BlogContent = {
     },
     {
       "id": "blog-tips",
-      "n": "10",
-      "h": "Tips to get the most out of Hmmly",
+      "n": "12",
+      "h": "Tips to get the most out of Thinkflies",
       "paras": [
         "Keep these six things in mind and play gets even better:"
       ],
